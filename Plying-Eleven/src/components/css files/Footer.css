@@ -1,0 +1,91 @@
+.Subscribe-container{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    /* border: 1px solid red; */
+    width: 80%;
+    margin-top: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 50px 0px 100px 0px;
+    background-color: rgb(222, 184, 135);
+    border-radius: 20px;
+    margin-bottom: -150px;
+
+
+    position: relative;
+    bottom: 0rem;
+    z-index: 10px;
+}
+
+.Subscribe-container p{
+    margin-top: -10px;
+    margin-bottom: 30px;
+}
+.Subscribe-container input{
+    height: 56px;
+    width: 400px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.301);
+    font-size: large;
+}
+.Subscribe-container button{
+    height: 60px;
+    width: 145px;
+    margin-left: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: large;
+    background-color: rgba(172, 255, 47, 0.541);
+
+}
+
+.footer-feature-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: -100px;
+    margin-right: -100px;
+    /* width: 100%; */
+    height: 600px;
+    color: white;
+    /* border: 1px solid red; */
+    padding-top: 150px;
+    background-color: navy;
+}
+.about-services-subscibe-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 88%;
+    padding: 0px 100px;
+    /* border: 1px solid red; */
+}
+.input-field{
+    height: 30px;
+    width: 280px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    border-right: none;
+    border: 1px solid rgba(255, 255, 255, 0.363);
+}
+.Subscribe-button{
+    height: 36px;
+    width: 80px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    border: none;
+    background-color: rgba(172, 255, 47, 0.541);
+}
+.footer-horizontal-line {
+  margin: 120px 0px 20px 0px;
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.425);
+  width: 100%;
+}
+.footer-text-color{
+    color: rgba(255, 255, 255, 0.534);
+}

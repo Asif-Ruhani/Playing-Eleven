@@ -1,0 +1,26 @@
+.selected-player-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.158);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+.player-info-container{
+    display: flex;
+    align-items: center;
+    column-gap: 15px;
+}
+.selected-player-image{
+    height: 80px;
+    width: 80px;
+}
+.name-category-container{
+    line-height: 8px;
+}
+.delete-button{
+    height: 25px;
+    width: 25px;
+    color: rgba(255, 0, 0, 0.664);
+}

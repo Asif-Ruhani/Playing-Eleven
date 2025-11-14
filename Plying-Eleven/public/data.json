@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "image": "https://www.zapcricket.com/cdn/shop/articles/WhatsApp_Image_2024-07-24_at_14.38.38.webp?v=1721812636",
+    "name": "David Warner",
+    "country": "Australia",
+    "category": "Batsman",
+    "rating": 91,
+    "style": "left-handed-bat",
+    "price": 750000
+  },
+  {
+    "id": 2,
+    "image": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_50/lsci/db/PICTURES/CMS/401300/401359.jpg",
+    "name": "Rohit Sharma",
+    "country": "India",
+    "category": "Batsman",
+    "rating": 89,
+    "style": "right-handed-bat",
+    "price": 800000
+  },
+  {
+    "id": 3,
+    "image": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-1150923255.jpg?crop=0.917xw:0.666xh;0.0255xw,0.0334xh&resize=640:*",
+    "name": "Joe Root",
+    "country": "England",
+    "category": "Batsman",
+    "rating": 87,
+    "style": "right-handed-bat",
+    "price": 700000
+  },
+  {
+    "id": 4,
+    "image": "https://www.livemint.com/lm-img/img/2025/02/10/original/Kane_Williamson__1739193929634.jpg",
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "category": "Batsman",
+    "rating": 88,
+    "style": "right-handed-bat",
+    "price": 720000
+  },
+  {
+    "id": 5,
+    "image": "https://st3.cricketcountry.com/wp-content/uploads/2024/02/Babar-Azam-1.jpg",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "category": "Batsman",
+    "rating": 90,
+    "style": "right-handed-bat",
+    "price": 710000
+  },
+  {
+    "id": 6,
+    "image": "https://c.ndtvimg.com/2025-03/t123hrig_steve-smith_650x400_05_March_25.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738",
+    "name": "Steve Smith",
+    "country": "Australia",
+    "category": "Batsman",
+    "rating": 89,
+    "style": "right-handed-bat",
+    "price": 770000
+  },
+  {
+    "id": 7,
+    "image": "https://images.firstpost.com/uploads/2025/04/shubman-gill-5-2025-04-fd6137c7dc2b8f5abc8f6f1a20177e53-1200x675.jpg?im=FitAndFill=(596,336)",
+    "name": "Shubman Gill",
+    "country": "India",
+    "category": "Batsman",
+    "rating": 85,
+    "style": "right-handed-bat",
+    "price": 680000
+  },
+  {
+    "id": 8,
+    "image": "https://media.assettype.com/gulfnews%2Fimport%2F2019%2F06%2F26%2FAustralia-s-Mitchell-Starc_16b9329c545_large.jpg",
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "category": "Bowler",
+    "rating": 87,
+    "style": "left-arm-fast",
+    "price": 800000
+  },
+  {
+    "id": 9,
+    "image": "https://www.mumbaiindians.com/static-assets/waf-images/89/73/73/16-9/1920-1080/EpoKMHyBvr.jpg",
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "category": "Bowler",
+    "rating": 90,
+    "style": "right-arm-fast",
+    "price": 850000
+  },
+  {
+    "id": 10,
+    "image": "https://static.cricketaddictor.com/images/posts/2025/Trent-Boult.webp?q=80",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "category": "Bowler",
+    "rating": 88,
+    "style": "left-arm-fast-medium",
+    "price": 790000
+  },
+  {
+    "id": 11,
+    "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/291900/291922.3.jpg",
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "category": "Bowler",
+    "rating": 86,
+    "style": "left-arm-fast",
+    "price": 760000
+  },
+  {
+    "id": 12,
+    "image": "https://www.zapcricket.com/cdn/shop/articles/WhatsApp_Image_2024-01-27_at_02.45.38.webp?v=1706649684",
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "category": "Bowler",
+    "rating": 89,
+    "style": "right-arm-leg-spin",
+    "price": 810000
+  },
+  {
+    "id": 13,
+    "image": "https://www.royalchallengers.com/PRRCB01/public/styles/1061x767_landscape/public/2020-04/chahal05032019.jpeg?h=ac5717d3&itok=FxTi282R",
+    "name": "Yuzvendra Chahal",
+    "country": "India",
+    "category": "Bowler",
+    "rating": 84,
+    "style": "right-arm-leg-spin",
+    "price": 690000
+  },
+  {
+    "id": 14,
+    "image": "https://i.guim.co.uk/img/media/006a7a88bbf10256fc31d958677fc2151f080c97/307_61_2293_1834/master/2293.jpg?width=465&dpr=1&s=none&crop=none",
+    "name": "Ben Stokes",
+    "country": "England",
+    "category": "All Rounder",
+    "rating": 91,
+    "style": "left-handed-bat, right-arm-fast-medium",
+    "price": 950000
+  },
+  {
+    "id": 15,
+    "image": "https://media.sportstiger.com/media/web-image-52-1742446699148-large.webp",
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "category": "All Rounder",
+    "rating": 90,
+    "style": "left-handed-bat, left-arm-orthodox",
+    "price": 920000
+  },
+  {
+    "id": 16,
+    "image": "https://c.ndtvimg.com/2025-05/1n05n05s_hardik-pandya_625x300_27_May_25.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738",
+    "name": "Hardik Pandya",
+    "country": "India",
+    "category": "All Rounder",
+    "rating": 88,
+    "style": "right-handed-bat, right-arm-fast-medium",
+    "price": 870000
+  },
+  {
+    "id": 17,
+    "image": "https://static.independent.co.uk/2023/11/07/17/07-699f9620f4254f2e9aae0f8fe9e580ab.jpg",
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "category": "All Rounder",
+    "rating": 87,
+    "style": "right-handed-bat, right-arm-off-break",
+    "price": 880000
+  },
+  {
+    "id": 19,
+    "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/369100/369116.6.jpg",
+    "name": "Mohammad Nabi",
+    "country": "Afghanistan",
+    "category": "All Rounder",
+    "rating": 85,
+    "style": "right-handed-bat, right-arm-off-break",
+    "price": 740000
+  },
+  {
+    "id": 20,
+    "image": "https://e0.365dm.com/15/03/1600x900/pat-cummins-australia_3271426.jpg?20150713131259",
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "category": "Bowler",
+    "rating": 88,
+    "style": "right-arm-fast",
+    "price": 820000
+  }
+]

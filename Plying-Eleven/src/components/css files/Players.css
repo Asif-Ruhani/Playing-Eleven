@@ -1,0 +1,72 @@
+.main-container{
+    margin-top: 80px;
+    /* border: 1px solid blue; */
+    margin-bottom: 500px;
+}
+
+.div1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+    
+    position: sticky;
+    top: 115px;
+    background-color: white;
+    width: 1748px;
+}
+
+.div1 h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+.available-button{
+    height: 60px;
+    width: 180px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    /* color: white; */
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-right: none;
+    border: 1px solid rgba(0, 0, 0, 0.315);
+}
+
+.change-available-button-background-color{
+    background-color: greenyellow;
+    height: 60px;
+    width: 180px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    /* color: white; */
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-right: none;
+    border: 1px solid rgba(0, 0, 0, 0.315);
+}
+
+.selected-button{
+    height: 60px;
+    width: 180px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    /* color: white; */
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-left: 1px solid rgba(0, 0, 0, 0.301);
+    border: 1px solid rgba(0, 0, 0, 0.315);
+}
+.change-selected-button-background-color{
+    background-color: greenyellow;
+    height: 60px;
+    width: 180px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    /* color: white; */
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-left: 1px solid rgba(0, 0, 0, 0.301);
+    border: 1px solid rgba(0, 0, 0, 0.315);
+}

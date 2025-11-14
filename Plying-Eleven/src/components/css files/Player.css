@@ -1,0 +1,95 @@
+
+.Players-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 15px;
+    row-gap: 35px;
+}
+
+.player-container{
+    width: 530px;
+    border: 1px solid rgba(0, 0, 0, 0.158); 
+    border-radius: 15px;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.player-image{
+    width: 525px;
+    height: 320px;
+    border-radius: 15px;
+}
+.player-image-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 1px solid blue; */
+}
+.player-name{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+.player-icon{
+    height: 30px;
+    width: 30px;
+    margin-left: 20px;
+}
+.flag-category-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+    /* border: 1px solid red; */
+    color: rgba(0, 0, 0, 0.534);
+    margin-top: -2rem;
+}
+.flag-country-container{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    /* border: 1px solid red; */
+}
+.category-container{
+    border: 1px solid rgba(0, 0, 0, 0.158);
+    background-color: rgba(128, 128, 128, 0.082);
+    border-radius: 7px;
+    width: 140px;
+    text-align: center;
+}
+.horizontal-line{
+    color: rgba(0, 0, 0, 0.397);
+    margin-top: -.5rem;
+}
+.rating-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgba(0, 0, 0, 0.582);
+    margin: -1rem 0rem -1.5rem 0rem;
+}
+.style-container{
+    font-size: larger;
+}
+.Price-container{
+    display: flex;
+    align-items: center;
+    column-gap: 3px;
+    font-size: 17px;
+}
+.Price-container h3{
+    color: rgba(0, 0, 0, 0.582);
+}
+.price-and-choose-button-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+    margin-top: -2rem;
+}
+.choose-button{
+    width:170px;
+    height: 50px;
+    border-radius: 7px;
+    font-size: large;
+    border: 1px solid rgba(0, 0, 0, 0.158);
+}

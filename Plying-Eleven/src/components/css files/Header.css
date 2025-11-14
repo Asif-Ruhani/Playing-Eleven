@@ -1,0 +1,39 @@
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+    background-color: white;
+
+    position: fixed;
+    top: 0px;
+    width: 1748px;
+    height: 120px;
+}
+.logo-container{
+    padding-top: 10px;
+}
+
+.header-feature-container{
+    display: flex;
+    column-gap: 50px;
+    align-items: center;
+}
+.header-feature-container a{
+    text-decoration: none;
+    font-size: 25px;
+}
+.coin-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 15px;
+    height: 60px;
+    font-size: large;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.226);
+}
+.Coin-icon{
+    color: goldenrod;
+    height: 25px;
+    width: 45px;
+}
